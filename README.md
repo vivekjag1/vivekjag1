@@ -2,9 +2,7 @@
 
 My name is Vivek Jagadeesh, and I am a graduate student majoring in Computer Science with a concentration in Cybersecurity at Worcester Polytechnic Institute (WPI) in Worcester, Massachusetts.
 
-My research interests include Kernel Development, Reverse Engineering, and Compiler Design. 
-
-My projects are all open-source, and mainly focus on Cybersecurity, Machine Learning, and some Web Development. 
+My research interests include Kernel Development, Reverse Engineering, and Compiler Design.  My projects are all open-source, and mainly focus on cybersecurity, machine learning, and some web development. 
 
 All my projects and interests are described on my portfolio website at https://vivekjagadeesh.com. 
 
